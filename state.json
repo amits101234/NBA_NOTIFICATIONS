@@ -36,7 +36,7 @@
     },
     "401909333": {
       "away": "Lakers",
-      "done": false,
+      "done": true,
       "final_seen": "2026-11-28T12:17:47Z",
       "home": "Spurs",
       "id": "401909333",
@@ -46,7 +46,7 @@
     },
     "401909336": {
       "away": "Warriors",
-      "done": false,
+      "done": true,
       "final_seen": "2026-11-28T12:17:47Z",
       "home": "Trail Blazers",
       "id": "401909336",
