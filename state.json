@@ -47,11 +47,12 @@
     "401910051": {
       "away": "Lakers",
       "done": false,
+      "final_seen": "2026-11-29T23:58:45Z",
       "home": "Grizzlies",
       "id": "401910051",
       "notified": {},
       "start": "2026-11-29T21:00:00Z",
-      "status": "scheduled"
+      "status": "final"
     },
     "401910058": {
       "away": "Pelicans",
@@ -60,7 +61,7 @@
       "id": "401910058",
       "notified": {},
       "start": "2026-11-29T23:00:00Z",
-      "status": "scheduled"
+      "status": "live"
     }
   },
   "heartbeat": "2026-11-29",
