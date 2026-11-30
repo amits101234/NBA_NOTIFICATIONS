@@ -46,7 +46,7 @@
     },
     "401910051": {
       "away": "Lakers",
-      "done": false,
+      "done": true,
       "final_seen": "2026-11-29T23:58:45Z",
       "home": "Grizzlies",
       "id": "401910051",
@@ -57,13 +57,23 @@
     "401910058": {
       "away": "Pelicans",
       "done": false,
+      "final_seen": "2026-11-30T07:54:50Z",
       "home": "Trail Blazers",
       "id": "401910058",
       "notified": {},
       "start": "2026-11-29T23:00:00Z",
-      "status": "live"
+      "status": "final"
+    },
+    "401910064": {
+      "away": "Lakers",
+      "done": false,
+      "home": "Rockets",
+      "id": "401910064",
+      "notified": {},
+      "start": "2026-12-01T00:30:00Z",
+      "status": "scheduled"
     }
   },
-  "heartbeat": "2026-11-29",
-  "schedule_day": "2026-11-29"
+  "heartbeat": "2026-11-30",
+  "schedule_day": "2026-11-30"
 }
