@@ -4,26 +4,6 @@
     "UCEjOSbbaOfgnfRODEEMYlCw": "UCEjOSbbaOfgnfRODEEMYlCw"
   },
   "games": {
-    "401910051": {
-      "away": "Lakers",
-      "done": true,
-      "final_seen": "2026-11-29T23:58:45Z",
-      "home": "Grizzlies",
-      "id": "401910051",
-      "notified": {},
-      "start": "2026-11-29T21:00:00Z",
-      "status": "final"
-    },
-    "401910058": {
-      "away": "Pelicans",
-      "done": true,
-      "final_seen": "2026-11-30T07:54:50Z",
-      "home": "Trail Blazers",
-      "id": "401910058",
-      "notified": {},
-      "start": "2026-11-29T23:00:00Z",
-      "status": "final"
-    },
     "401910064": {
       "away": "Lakers",
       "done": true,
@@ -36,7 +16,7 @@
     },
     "401910069": {
       "away": "Grizzlies",
-      "done": false,
+      "done": true,
       "final_seen": "2026-12-02T07:18:37Z",
       "home": "76ers",
       "id": "401910069",
@@ -46,7 +26,7 @@
     },
     "401910074": {
       "away": "Timberwolves",
-      "done": false,
+      "done": true,
       "final_seen": "2026-12-02T07:18:37Z",
       "home": "Trail Blazers",
       "id": "401910074",
@@ -57,22 +37,33 @@
     "401910077": {
       "away": "Nuggets",
       "done": false,
+      "final_seen": "2026-12-03T09:13:29Z",
       "home": "76ers",
       "id": "401910077",
       "notified": {},
       "start": "2026-12-03T00:00:00Z",
-      "status": "scheduled"
+      "status": "final"
     },
     "401910081": {
       "away": "Lakers",
       "done": false,
+      "final_seen": "2026-12-03T09:13:29Z",
       "home": "Pelicans",
       "id": "401910081",
       "notified": {},
       "start": "2026-12-03T01:00:00Z",
+      "status": "final"
+    },
+    "401910089": {
+      "away": "Jazz",
+      "done": false,
+      "home": "Trail Blazers",
+      "id": "401910089",
+      "notified": {},
+      "start": "2026-12-04T03:00:00Z",
       "status": "scheduled"
     }
   },
-  "heartbeat": "2026-12-02",
-  "schedule_day": "2026-12-02"
+  "heartbeat": "2026-12-03",
+  "schedule_day": "2026-12-03"
 }
