@@ -6,7 +6,7 @@
   "games": {
     "401909450": {
       "away": "76ers",
-      "done": false,
+      "done": true,
       "final_seen": "2026-12-05T03:55:48Z",
       "home": "Hawks",
       "id": "401909450",
@@ -14,15 +14,14 @@
       "start": "2026-12-05T00:00:00Z",
       "status": "final"
     },
-    "401910074": {
-      "away": "Timberwolves",
-      "done": true,
-      "final_seen": "2026-12-02T07:18:37Z",
+    "401909453": {
+      "away": "Grizzlies",
+      "done": false,
       "home": "Trail Blazers",
-      "id": "401910074",
+      "id": "401909453",
       "notified": {},
-      "start": "2026-12-02T04:00:00Z",
-      "status": "final"
+      "start": "2026-12-06T03:00:00Z",
+      "status": "scheduled"
     },
     "401910077": {
       "away": "Nuggets",
@@ -56,5 +55,5 @@
     }
   },
   "heartbeat": "2026-12-05",
-  "schedule_day": "2026-12-04"
+  "schedule_day": "2026-12-05"
 }
