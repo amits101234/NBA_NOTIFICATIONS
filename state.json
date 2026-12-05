@@ -7,20 +7,11 @@
     "401909450": {
       "away": "76ers",
       "done": false,
+      "final_seen": "2026-12-05T03:55:48Z",
       "home": "Hawks",
       "id": "401909450",
       "notified": {},
       "start": "2026-12-05T00:00:00Z",
-      "status": "scheduled"
-    },
-    "401910069": {
-      "away": "Grizzlies",
-      "done": true,
-      "final_seen": "2026-12-02T07:18:37Z",
-      "home": "76ers",
-      "id": "401910069",
-      "notified": {},
-      "start": "2026-12-02T00:00:00Z",
       "status": "final"
     },
     "401910074": {
@@ -64,6 +55,6 @@
       "status": "final"
     }
   },
-  "heartbeat": "2026-12-04",
+  "heartbeat": "2026-12-05",
   "schedule_day": "2026-12-04"
 }
