@@ -23,26 +23,6 @@
       "start": "2026-12-06T03:00:00Z",
       "status": "scheduled"
     },
-    "401910077": {
-      "away": "Nuggets",
-      "done": true,
-      "final_seen": "2026-12-03T09:13:29Z",
-      "home": "76ers",
-      "id": "401910077",
-      "notified": {},
-      "start": "2026-12-03T00:00:00Z",
-      "status": "final"
-    },
-    "401910081": {
-      "away": "Lakers",
-      "done": true,
-      "final_seen": "2026-12-03T09:13:29Z",
-      "home": "Pelicans",
-      "id": "401910081",
-      "notified": {},
-      "start": "2026-12-03T01:00:00Z",
-      "status": "final"
-    },
     "401910089": {
       "away": "Jazz",
       "done": true,
@@ -54,6 +34,6 @@
       "status": "final"
     }
   },
-  "heartbeat": "2026-12-05",
+  "heartbeat": "2026-12-06",
   "schedule_day": "2026-12-05"
 }
