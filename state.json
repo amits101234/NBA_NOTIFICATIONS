@@ -24,26 +24,17 @@
       "start": "2026-12-06T03:00:00Z",
       "status": "final"
     },
-    "401910089": {
-      "away": "Jazz",
-      "done": true,
-      "final_seen": "2026-12-04T06:58:50Z",
-      "home": "Trail Blazers",
-      "id": "401910089",
-      "notified": {},
-      "start": "2026-12-04T03:00:00Z",
-      "status": "final"
-    },
     "401937101": {
       "away": "Lakers",
       "done": false,
+      "final_seen": "2026-12-07T09:43:54Z",
       "home": "Thunder",
       "id": "401937101",
       "notified": {},
       "start": "2026-12-07T00:00:00Z",
-      "status": "scheduled"
+      "status": "final"
     }
   },
   "heartbeat": "2026-12-07",
-  "schedule_day": "2026-12-06"
+  "schedule_day": "2026-12-07"
 }
