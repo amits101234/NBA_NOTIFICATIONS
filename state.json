@@ -4,16 +4,6 @@
     "UCEjOSbbaOfgnfRODEEMYlCw": "UCEjOSbbaOfgnfRODEEMYlCw"
   },
   "games": {
-    "401909450": {
-      "away": "76ers",
-      "done": true,
-      "final_seen": "2026-12-05T03:55:48Z",
-      "home": "Hawks",
-      "id": "401909450",
-      "notified": {},
-      "start": "2026-12-05T00:00:00Z",
-      "status": "final"
-    },
     "401909453": {
       "away": "Grizzlies",
       "done": true,
@@ -35,6 +25,6 @@
       "status": "final"
     }
   },
-  "heartbeat": "2026-12-07",
-  "schedule_day": "2026-12-07"
+  "heartbeat": "2026-12-08",
+  "schedule_day": "2026-12-08"
 }
