@@ -4,16 +4,6 @@
     "UCEjOSbbaOfgnfRODEEMYlCw": "UCEjOSbbaOfgnfRODEEMYlCw"
   },
   "games": {
-    "401909453": {
-      "away": "Grizzlies",
-      "done": true,
-      "final_seen": "2026-12-06T10:46:10Z",
-      "home": "Trail Blazers",
-      "id": "401909453",
-      "notified": {},
-      "start": "2026-12-06T03:00:00Z",
-      "status": "final"
-    },
     "401937101": {
       "away": "Lakers",
       "done": true,
@@ -25,6 +15,6 @@
       "status": "final"
     }
   },
-  "heartbeat": "2026-12-08",
-  "schedule_day": "2026-12-08"
+  "heartbeat": "2026-12-09",
+  "schedule_day": "2026-12-09"
 }
