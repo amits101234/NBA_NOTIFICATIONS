@@ -7,31 +7,34 @@
     "401937115": {
       "away": "Jazz",
       "done": false,
+      "final_seen": "2026-12-11T17:06:59Z",
       "home": "Lakers",
       "id": "401937115",
       "notified": {},
       "start": "2026-12-11T03:00:00Z",
-      "status": "scheduled"
+      "status": "final"
     },
     "401938680": {
       "away": "Pistons",
       "done": false,
+      "final_seen": "2026-12-11T17:06:59Z",
       "home": "76ers",
       "id": "401938680",
       "notified": {},
       "start": "2026-12-11T00:00:00Z",
-      "status": "scheduled"
+      "status": "final"
     },
     "401938765": {
       "away": "Trail Blazers",
       "done": false,
+      "final_seen": "2026-12-11T17:06:59Z",
       "home": "Mavericks",
       "id": "401938765",
       "notified": {},
       "start": "2026-12-11T01:00:00Z",
-      "status": "scheduled"
+      "status": "final"
     }
   },
   "heartbeat": "2026-12-11",
-  "schedule_day": "2026-12-10"
+  "schedule_day": "2026-12-11"
 }
