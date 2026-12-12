@@ -4,9 +4,27 @@
     "UCEjOSbbaOfgnfRODEEMYlCw": "UCEjOSbbaOfgnfRODEEMYlCw"
   },
   "games": {
+    "401910092": {
+      "away": "Magic",
+      "done": false,
+      "home": "76ers",
+      "id": "401910092",
+      "notified": {},
+      "start": "2026-12-13T00:30:00Z",
+      "status": "scheduled"
+    },
+    "401910097": {
+      "away": "Hawks",
+      "done": false,
+      "home": "Trail Blazers",
+      "id": "401910097",
+      "notified": {},
+      "start": "2026-12-13T03:00:00Z",
+      "status": "scheduled"
+    },
     "401937115": {
       "away": "Jazz",
-      "done": false,
+      "done": true,
       "final_seen": "2026-12-11T17:06:59Z",
       "home": "Lakers",
       "id": "401937115",
@@ -16,7 +34,7 @@
     },
     "401938680": {
       "away": "Pistons",
-      "done": false,
+      "done": true,
       "final_seen": "2026-12-11T17:06:59Z",
       "home": "76ers",
       "id": "401938680",
@@ -26,7 +44,7 @@
     },
     "401938765": {
       "away": "Trail Blazers",
-      "done": false,
+      "done": true,
       "final_seen": "2026-12-11T17:06:59Z",
       "home": "Mavericks",
       "id": "401938765",
@@ -35,6 +53,6 @@
       "status": "final"
     }
   },
-  "heartbeat": "2026-12-11",
-  "schedule_day": "2026-12-11"
+  "heartbeat": "2026-12-12",
+  "schedule_day": "2026-12-12"
 }
