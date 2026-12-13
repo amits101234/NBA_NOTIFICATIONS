@@ -7,20 +7,22 @@
     "401910092": {
       "away": "Magic",
       "done": false,
+      "final_seen": "2026-12-13T13:54:13Z",
       "home": "76ers",
       "id": "401910092",
       "notified": {},
       "start": "2026-12-13T00:30:00Z",
-      "status": "scheduled"
+      "status": "final"
     },
     "401910097": {
       "away": "Hawks",
       "done": false,
+      "final_seen": "2026-12-13T13:54:13Z",
       "home": "Trail Blazers",
       "id": "401910097",
       "notified": {},
       "start": "2026-12-13T03:00:00Z",
-      "status": "scheduled"
+      "status": "final"
     },
     "401937115": {
       "away": "Jazz",
@@ -54,5 +56,5 @@
     }
   },
   "heartbeat": "2026-12-13",
-  "schedule_day": "2026-12-12"
+  "schedule_day": "2026-12-13"
 }
