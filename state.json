@@ -23,8 +23,26 @@
       "notified": {},
       "start": "2026-12-13T03:00:00Z",
       "status": "final"
+    },
+    "401910106": {
+      "away": "76ers",
+      "done": false,
+      "home": "Magic",
+      "id": "401910106",
+      "notified": {},
+      "start": "2026-12-15T00:00:00Z",
+      "status": "scheduled"
+    },
+    "401910114": {
+      "away": "Pelicans",
+      "done": false,
+      "home": "Lakers",
+      "id": "401910114",
+      "notified": {},
+      "start": "2026-12-15T03:00:00Z",
+      "status": "scheduled"
     }
   },
   "heartbeat": "2026-12-14",
-  "schedule_day": "2026-12-13"
+  "schedule_day": "2026-12-14"
 }
