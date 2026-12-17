@@ -37,13 +37,32 @@
     "401910129": {
       "away": "Lakers",
       "done": false,
+      "final_seen": "2026-12-17T06:22:46Z",
       "home": "Timberwolves",
       "id": "401910129",
       "notified": {},
-      "start": "2026-12-17T02:30:00Z",
+      "start": "2026-12-17T02:47:00Z",
+      "status": "final"
+    },
+    "401910130": {
+      "away": "Trail Blazers",
+      "done": false,
+      "home": "Pacers",
+      "id": "401910130",
+      "notified": {},
+      "start": "2026-12-18T00:00:00Z",
+      "status": "scheduled"
+    },
+    "401910131": {
+      "away": "Mavericks",
+      "done": false,
+      "home": "76ers",
+      "id": "401910131",
+      "notified": {},
+      "start": "2026-12-18T00:00:00Z",
       "status": "scheduled"
     }
   },
   "heartbeat": "2026-12-17",
-  "schedule_day": "2026-12-16"
+  "schedule_day": "2026-12-17"
 }
