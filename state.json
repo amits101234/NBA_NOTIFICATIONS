@@ -26,7 +26,7 @@
     },
     "401910130": {
       "away": "Trail Blazers",
-      "done": false,
+      "done": true,
       "final_seen": "2026-12-18T07:16:58Z",
       "home": "Pacers",
       "id": "401910130",
@@ -36,7 +36,7 @@
     },
     "401910131": {
       "away": "Mavericks",
-      "done": false,
+      "done": true,
       "final_seen": "2026-12-18T07:16:58Z",
       "home": "76ers",
       "id": "401910131",
