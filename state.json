@@ -4,16 +4,6 @@
     "UCEjOSbbaOfgnfRODEEMYlCw": "UCEjOSbbaOfgnfRODEEMYlCw"
   },
   "games": {
-    "401910106": {
-      "away": "76ers",
-      "done": true,
-      "final_seen": "2026-12-15T15:48:39Z",
-      "home": "Magic",
-      "id": "401910106",
-      "notified": {},
-      "start": "2026-12-15T00:00:00Z",
-      "status": "final"
-    },
     "401910114": {
       "away": "Pelicans",
       "done": true,
@@ -63,6 +53,6 @@
       "status": "scheduled"
     }
   },
-  "heartbeat": "2026-12-17",
+  "heartbeat": "2026-12-18",
   "schedule_day": "2026-12-17"
 }
