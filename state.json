@@ -4,16 +4,6 @@
     "UCEjOSbbaOfgnfRODEEMYlCw": "UCEjOSbbaOfgnfRODEEMYlCw"
   },
   "games": {
-    "401910116": {
-      "away": "Nuggets",
-      "done": true,
-      "final_seen": "2026-12-16T07:31:33Z",
-      "home": "Trail Blazers",
-      "id": "401910116",
-      "notified": {},
-      "start": "2026-12-16T04:00:00Z",
-      "status": "final"
-    },
     "401910129": {
       "away": "Lakers",
       "done": true,
@@ -47,13 +37,32 @@
     "401910142": {
       "away": "Lakers",
       "done": false,
+      "final_seen": "2026-12-19T06:57:50Z",
       "home": "Timberwolves",
       "id": "401910142",
       "notified": {},
       "start": "2026-12-19T01:00:00Z",
+      "status": "final"
+    },
+    "401910145": {
+      "away": "Trail Blazers",
+      "done": false,
+      "home": "Hornets",
+      "id": "401910145",
+      "notified": {},
+      "start": "2026-12-19T23:00:00Z",
+      "status": "scheduled"
+    },
+    "401910148": {
+      "away": "Lakers",
+      "done": false,
+      "home": "Nuggets",
+      "id": "401910148",
+      "notified": {},
+      "start": "2026-12-20T02:00:00Z",
       "status": "scheduled"
     }
   },
   "heartbeat": "2026-12-19",
-  "schedule_day": "2026-12-18"
+  "schedule_day": "2026-12-19"
 }
