@@ -47,11 +47,12 @@
     "401910145": {
       "away": "Trail Blazers",
       "done": false,
+      "final_seen": "2026-12-20T02:11:36Z",
       "home": "Hornets",
       "id": "401910145",
       "notified": {},
       "start": "2026-12-19T23:00:00Z",
-      "status": "scheduled"
+      "status": "final"
     },
     "401910148": {
       "away": "Lakers",
@@ -60,9 +61,9 @@
       "id": "401910148",
       "notified": {},
       "start": "2026-12-20T02:00:00Z",
-      "status": "scheduled"
+      "status": "live"
     }
   },
-  "heartbeat": "2026-12-19",
+  "heartbeat": "2026-12-20",
   "schedule_day": "2026-12-19"
 }
