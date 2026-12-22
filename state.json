@@ -4,16 +4,6 @@
     "UCEjOSbbaOfgnfRODEEMYlCw": "UCEjOSbbaOfgnfRODEEMYlCw"
   },
   "games": {
-    "401910142": {
-      "away": "Lakers",
-      "done": true,
-      "final_seen": "2026-12-19T06:57:50Z",
-      "home": "Timberwolves",
-      "id": "401910142",
-      "notified": {},
-      "start": "2026-12-19T01:00:00Z",
-      "status": "final"
-    },
     "401910145": {
       "away": "Trail Blazers",
       "done": true,
@@ -37,20 +27,22 @@
     "401910159": {
       "away": "76ers",
       "done": false,
+      "final_seen": "2026-12-22T04:06:44Z",
       "home": "Hornets",
       "id": "401910159",
       "notified": {},
       "start": "2026-12-22T00:00:00Z",
-      "status": "scheduled"
+      "status": "final"
     },
     "401910162": {
       "away": "Trail Blazers",
       "done": false,
+      "final_seen": "2026-12-22T04:06:44Z",
       "home": "Nets",
       "id": "401910162",
       "notified": {},
       "start": "2026-12-22T00:30:00Z",
-      "status": "scheduled"
+      "status": "final"
     },
     "401910167": {
       "away": "Pacers",
@@ -59,9 +51,9 @@
       "id": "401910167",
       "notified": {},
       "start": "2026-12-22T03:00:00Z",
-      "status": "scheduled"
+      "status": "live"
     }
   },
-  "heartbeat": "2026-12-21",
+  "heartbeat": "2026-12-22",
   "schedule_day": "2026-12-21"
 }
