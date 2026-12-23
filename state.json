@@ -33,8 +33,35 @@
       "notified": {},
       "start": "2026-12-22T03:00:00Z",
       "status": "final"
+    },
+    "401910175": {
+      "away": "Trail Blazers",
+      "done": false,
+      "home": "Celtics",
+      "id": "401910175",
+      "notified": {},
+      "start": "2026-12-24T00:30:00Z",
+      "status": "scheduled"
+    },
+    "401910179": {
+      "away": "Rockets",
+      "done": false,
+      "home": "76ers",
+      "id": "401910179",
+      "notified": {},
+      "start": "2026-12-24T00:30:00Z",
+      "status": "scheduled"
+    },
+    "401910184": {
+      "away": "Nuggets",
+      "done": false,
+      "home": "Lakers",
+      "id": "401910184",
+      "notified": {},
+      "start": "2026-12-24T03:00:00Z",
+      "status": "scheduled"
     }
   },
   "heartbeat": "2026-12-23",
-  "schedule_day": "2026-12-22"
+  "schedule_day": "2026-12-23"
 }
