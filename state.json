@@ -41,7 +41,7 @@
       "id": "401910175",
       "notified": {},
       "start": "2026-12-24T00:30:00Z",
-      "status": "scheduled"
+      "status": "live"
     },
     "401910179": {
       "away": "Rockets",
@@ -50,7 +50,7 @@
       "id": "401910179",
       "notified": {},
       "start": "2026-12-24T00:30:00Z",
-      "status": "scheduled"
+      "status": "live"
     },
     "401910184": {
       "away": "Nuggets",
@@ -62,6 +62,6 @@
       "status": "scheduled"
     }
   },
-  "heartbeat": "2026-12-23",
+  "heartbeat": "2026-12-24",
   "schedule_day": "2026-12-23"
 }
