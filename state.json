@@ -7,11 +7,12 @@
     "401909099": {
       "away": "76ers",
       "done": false,
+      "final_seen": "2026-12-26T01:01:56Z",
       "home": "Lakers",
       "id": "401909099",
       "notified": {},
       "start": "2026-12-25T22:00:00Z",
-      "status": "scheduled"
+      "status": "final"
     },
     "401910175": {
       "away": "Trail Blazers",
@@ -44,6 +45,6 @@
       "status": "final"
     }
   },
-  "heartbeat": "2026-12-25",
+  "heartbeat": "2026-12-26",
   "schedule_day": "2026-12-25"
 }
