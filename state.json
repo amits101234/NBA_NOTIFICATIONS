@@ -47,11 +47,12 @@
     "401910187": {
       "away": "Trail Blazers",
       "done": false,
+      "final_seen": "2026-12-26T22:39:01Z",
       "home": "Wizards",
       "id": "401910187",
       "notified": {},
       "start": "2026-12-26T18:00:00Z",
-      "status": "scheduled"
+      "status": "final"
     }
   },
   "heartbeat": "2026-12-26",
