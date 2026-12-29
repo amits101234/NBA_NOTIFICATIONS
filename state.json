@@ -43,8 +43,35 @@
       "notified": {},
       "start": "2026-12-28T02:00:00Z",
       "status": "final"
+    },
+    "401910217": {
+      "away": "Nets",
+      "done": false,
+      "home": "Trail Blazers",
+      "id": "401910217",
+      "notified": {},
+      "start": "2026-12-30T03:00:00Z",
+      "status": "scheduled"
+    },
+    "401910218": {
+      "away": "76ers",
+      "done": false,
+      "home": "Kings",
+      "id": "401910218",
+      "notified": {},
+      "start": "2026-12-30T03:00:00Z",
+      "status": "scheduled"
+    },
+    "401910219": {
+      "away": "Rockets",
+      "done": false,
+      "home": "Lakers",
+      "id": "401910219",
+      "notified": {},
+      "start": "2026-12-30T03:30:00Z",
+      "status": "scheduled"
     }
   },
   "heartbeat": "2026-12-29",
-  "schedule_day": "2026-12-28"
+  "schedule_day": "2026-12-29"
 }
