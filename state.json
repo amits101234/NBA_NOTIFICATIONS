@@ -36,7 +36,7 @@
     },
     "401910217": {
       "away": "Nets",
-      "done": false,
+      "done": true,
       "final_seen": "2026-12-30T08:33:40Z",
       "home": "Trail Blazers",
       "id": "401910217",
@@ -46,7 +46,7 @@
     },
     "401910218": {
       "away": "76ers",
-      "done": false,
+      "done": true,
       "final_seen": "2026-12-30T08:33:40Z",
       "home": "Kings",
       "id": "401910218",
@@ -56,7 +56,7 @@
     },
     "401910219": {
       "away": "Rockets",
-      "done": false,
+      "done": true,
       "final_seen": "2026-12-30T08:33:40Z",
       "home": "Lakers",
       "id": "401910219",
