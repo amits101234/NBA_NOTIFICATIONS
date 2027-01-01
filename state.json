@@ -47,13 +47,14 @@
     "401910232": {
       "away": "Lakers",
       "done": false,
+      "final_seen": "2027-01-01T03:55:36Z",
       "home": "Pelicans",
       "id": "401910232",
       "notified": {},
       "start": "2027-01-01T01:00:00Z",
-      "status": "scheduled"
+      "status": "final"
     }
   },
-  "heartbeat": "2026-12-31",
+  "heartbeat": "2027-01-01",
   "schedule_day": "2026-12-31"
 }
