@@ -46,15 +46,24 @@
     },
     "401910232": {
       "away": "Lakers",
-      "done": false,
+      "done": true,
       "final_seen": "2027-01-01T03:55:36Z",
       "home": "Pelicans",
       "id": "401910232",
       "notified": {},
       "start": "2027-01-01T01:00:00Z",
       "status": "final"
+    },
+    "401910238": {
+      "away": "76ers",
+      "done": false,
+      "home": "Bucks",
+      "id": "401910238",
+      "notified": {},
+      "start": "2027-01-02T01:00:00Z",
+      "status": "scheduled"
     }
   },
   "heartbeat": "2027-01-01",
-  "schedule_day": "2026-12-31"
+  "schedule_day": "2027-01-01"
 }
