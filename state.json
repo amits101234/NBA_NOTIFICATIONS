@@ -4,36 +4,6 @@
     "UCEjOSbbaOfgnfRODEEMYlCw": "UCEjOSbbaOfgnfRODEEMYlCw"
   },
   "games": {
-    "401910217": {
-      "away": "Nets",
-      "done": true,
-      "final_seen": "2026-12-30T08:33:40Z",
-      "home": "Trail Blazers",
-      "id": "401910217",
-      "notified": {},
-      "start": "2026-12-30T03:00:00Z",
-      "status": "final"
-    },
-    "401910218": {
-      "away": "76ers",
-      "done": true,
-      "final_seen": "2026-12-30T08:33:40Z",
-      "home": "Kings",
-      "id": "401910218",
-      "notified": {},
-      "start": "2026-12-30T03:00:00Z",
-      "status": "final"
-    },
-    "401910219": {
-      "away": "Rockets",
-      "done": true,
-      "final_seen": "2026-12-30T08:33:40Z",
-      "home": "Lakers",
-      "id": "401910219",
-      "notified": {},
-      "start": "2026-12-30T03:30:00Z",
-      "status": "final"
-    },
     "401910223": {
       "away": "76ers",
       "done": true,
@@ -57,13 +27,32 @@
     "401910238": {
       "away": "76ers",
       "done": false,
+      "final_seen": "2027-01-02T07:46:24Z",
       "home": "Bucks",
       "id": "401910238",
       "notified": {},
       "start": "2027-01-02T01:00:00Z",
+      "status": "final"
+    },
+    "401910246": {
+      "away": "Lakers",
+      "done": false,
+      "home": "Bulls",
+      "id": "401910246",
+      "notified": {},
+      "start": "2027-01-03T01:00:00Z",
+      "status": "scheduled"
+    },
+    "401910250": {
+      "away": "Celtics",
+      "done": false,
+      "home": "Trail Blazers",
+      "id": "401910250",
+      "notified": {},
+      "start": "2027-01-03T03:00:00Z",
       "status": "scheduled"
     }
   },
   "heartbeat": "2027-01-02",
-  "schedule_day": "2027-01-01"
+  "schedule_day": "2027-01-02"
 }
